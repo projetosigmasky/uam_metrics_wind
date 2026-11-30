@@ -165,6 +165,7 @@ function escapeHtml(value) {
 }
 
 const kpaNames = {safety: "Segurança", efficiency: "Eficiência", capacity: "Capacidade", predictability: "Previsibilidade", equity: "Equidade"};
+const cardPanels = Object.keys(kpaNames).filter(panel => panel !== "capacity");
 // Only explicitly listed Product III KPIs may cross the presentation boundary.
 // The raw publication and internal audit fields remain unchanged.
 const kpiSeries = {
@@ -215,23 +216,45 @@ function displayValue(value, unit) {
     ? value.toExponential(2).replace(".", ",") : formatNumber(value, count ? 0 : 2);
   return `${number} ${unit}`.trim();
 }
+function eventCount(value, replicas) {
+  return displayValue(value, replicas > 1 ? "eventos por réplica (média)" : "eventos");
+}
+
+function applyKpiSelection(panel, selected) {
+  document.getElementById(`panel-${panel}`).querySelectorAll("[data-kpi]").forEach(node => {
+    node.hidden = Boolean(selected && node.dataset.kpi !== selected);
+  });
+}
+
+function initKpiPickers() {
+  for (const panel of cardPanels) {
+    const picker = document.getElementById(`select-kpi-${panel}`);
+    for (const metric of publicCatalog(panel)) picker.add(new Option(metric.name, metric.id));
+    picker.addEventListener("change", () => applyKpiSelection(panel, picker.value));
+  }
+}
+
 function comparisonRow() {
   return state.comparison?.days?.flatMap(day => day.rows || []).find(row => row.run_index === state.activeRunIndex);
 }
 function renderMetrics(dashboard) {
   const run = state.runs[state.activeRunIndex];
-  for (const panel of Object.keys(kpaNames)) {
+  for (const panel of cardPanels) {
     document.getElementById(`kpis-${panel}`).innerHTML = publicCatalog(panel).map(metric => {
       let values = (kpiSeries[metric.id] || []).map(([path, unit]) => {
         const value = numericValue(dashboard, path);
-        return `<p>${escapeHtml(displayValue(value, unit))}</p>`;
+        return `<p>${escapeHtml(unit === "eventos" ? eventCount(value, run.replica_count) : displayValue(value, unit))}</p>`;
       }).join("");
       if (metric.id === "tls") {
         const target = numericValue(dashboard, "safety.tls_target_per_flight_hour");
         const rate = numericValue(dashboard, "safety.expected_mac_per_100k_flight_hours");
         values = `<p>${escapeHtml(displayValue(target == null ? null : target * 100000, "MAC/100.000 h de voo"))}</p><p>${rate == null || target == null ? "Comparação indisponível" : rate <= target * 100000 ? "Nível de Segurança ≤ TLS" : "Nível de Segurança > TLS"}</p>`;
       }
-      if (metric.id === "risk_ratio") values = `<p>${escapeHtml(displayValue(valueAt(comparisonRow(), "risk_ratio_vs_reference"), ""))}</p>`;
+      if (metric.id === "risk_ratio") {
+        const row = comparisonRow();
+        const reference = row?.reference_variant_key;
+        values = `<p>${escapeHtml(displayValue(valueAt(row, "risk_ratio_vs_reference"), ""))}</p><small>${reference ? "Referência configurada · " + escapeHtml(reference.toUpperCase()) : "Referência não informada"}</small>`;
+      }
       if (resourceSeries[metric.id]) values = "<p>Resultados por recurso na tabela abaixo.</p>";
       if (metric.id === "flight_time_variability" && run.indicator_maps?.od_pairs?.features?.some(feature => feature.properties.iqr_s != null)) {
         values = "<p>IQR e desvio padrão por par OD no mapa.</p>";
@@ -252,8 +275,8 @@ function evtolAirportCards(data) {
   const perAirport = ["SBSP", "SBGR", "SBKP"].map(code =>
     `${code}: ${formatNumber(airports[code]?.lowc_events ?? 0, 2)} LoWC · ${formatNumber(airports[code]?.nmac_events ?? 0, 2)} NMAC`);
   return [
-    ["Perda de separação (LoWC)", [displayValue(data.lowc_events, "eventos"), displayValue(data.lowc_per_flight_hour, "eventos/h de voo eVTOL")]],
-    ["NMAC", [displayValue(data.nmac_events, "eventos"), displayValue(data.nmac_per_flight_hour, "eventos/h de voo eVTOL")]],
+    ["Perda de separação (LoWC)", [eventCount(data.lowc_events, data.replica_count), displayValue(data.lowc_per_flight_hour, "eventos/h de voo eVTOL")]],
+    ["NMAC", [eventCount(data.nmac_events, data.replica_count), displayValue(data.nmac_per_flight_hour, "eventos/h de voo eVTOL")]],
     ["Eventos por aeroporto", perAirport],
     ["MAC estimada", [displayValue(data.expected_mac_per_100k_flight_hours, "MAC/100.000 h de voo eVTOL")]],
     ["Menor separação horizontal no mesmo nível", [displayValue(data.min_horizontal_m_co_altitude, "m")]],
@@ -293,7 +316,7 @@ function boxplotSvg(values, label) {
   const padding = (max - min) * .1 || Math.abs(min) * .1 || 1;
   const y = value => 174 - 156 * (value - min + padding) / (max - min + 2 * padding);
   const number = value => displayValue(value, "");
-  const summary = `Mediana ${number(median)} · Q1 ${number(q1)} · Q3 ${number(q3)} · média ${number(average)}`;
+  const summary = `Mediana ${number(median)} · Q1 ${number(q1)} · Q3 ${number(q3)} · média ${number(average)} · mínimo ${number(min)} · máximo ${number(max)}`;
   const ticks = [...new Set([min, median, max])];
   return `<figure class="replica-boxplot">
     <svg viewBox="0 0 320 192" role="img" aria-label="${escapeHtml(label)}. ${summary}">
@@ -310,13 +333,13 @@ function boxplotSvg(values, label) {
 
 function renderCharts(dashboard) {
   const run = state.runs[state.activeRunIndex];
-  for (const panel of Object.keys(kpaNames)) {
+  for (const panel of cardPanels) {
     document.getElementById(`charts-${panel}`).innerHTML = publicCatalog(panel).flatMap(metric =>
       publicStabilityEntries(run, metric).filter(([, data]) => Array.isArray(data.values))
         .map(([key, data]) => {
           const values = data.denominators ? data.values.map((value, i) =>
             value == null || !(data.denominators[i] > 0) ? null : value / data.denominators[i]) : data.values;
-          return `<article class="chart-card"><h3>${escapeHtml(stabilityLabels[key])}</h3>${boxplotSvg(values, stabilityLabels[key])}</article>`;
+          return `<article class="chart-card" data-kpi="${metric.id}"><h3>${escapeHtml(stabilityLabels[key])}</h3>${boxplotSvg(values, stabilityLabels[key])}</article>`;
         })
     ).join("");
   }
@@ -327,19 +350,8 @@ function renderCharts(dashboard) {
     const src = available ? dashboard.charts?.[key] : null;
     // Source paths are generated by the pipeline and must remain local assets.
     const safe = typeof src === "string" && /^assets\/[\w./-]+\.png$/.test(src) && !src.includes("..");
-    return `<article class="chart-card"><h3>${title}</h3>${safe ? `<img src="${escapeHtml(src)}" alt="${title}: distribuição média por réplica" /><p>Média por réplica válida; faixa mínimo–máximo entre réplicas.</p>` : "<p>Gráfico indisponível neste cenário.</p>"}</article>`;
+    return `<article class="chart-card" data-kpi="${key === "distance_histogram" ? "distance" : key}"><h3>${title}</h3>${safe ? `<img src="${escapeHtml(src)}" alt="${title}: distribuição média por réplica" /><p>Média por réplica válida; faixa mínimo–máximo entre réplicas.</p>` : "<p>Gráfico indisponível neste cenário.</p>"}</article>`;
   }).join("");
-}
-function renderCapacity(dashboard) {
-  const rows = [];
-  for (const [key, label] of [["od_pairs", "Par OD"], ["trajectory_groups", "Grupo de trajetória"], ["planned_reh", "Trecho REH"]]) {
-    const group = dashboard.capacity?.throughput?.[key];
-    if (!group?.available) continue;
-    for (const resource of group.top_resources || []) {
-      rows.push(`<tr><td>${escapeHtml(label)}</td><td>${escapeHtml(resource.label || resource.resource_id)}</td><td>${displayValue(valueAt(resource, "peak_throughput_per_hour"), "ops/h")}</td><td>${displayValue(valueAt(resource, "capacity_reference_per_hour") ?? valueAt(group, "capacity_reference_per_hour"), "ops/h")}</td><td>${displayValue(valueAt(resource, "utilization_peak"), "")}</td></tr>`);
-    }
-  }
-  document.getElementById("charts-capacity").innerHTML += `<div class="table-wrap"><table class="comparison-table"><thead><tr><th>Tipo de recurso</th><th>Recurso</th><th>Throughput por Recurso (pico)</th><th>Capacidade Prática de Recurso (P95)</th><th>Utilização de Recurso (pico)</th></tr></thead><tbody>${rows.join("") || '<tr><td colspan="5">Indicadores indisponíveis neste cenário.</td></tr>'}</tbody></table><p>P95 calculado por réplica e agregado por média. Throughput baseado em inícios de voo e atribuição à rota planejada.</p></div>`;
 }
 function publicStabilityEntries(run, metric) {
   const panels = run.stability?.panels || {};
@@ -368,7 +380,7 @@ function activateKpa(kpa) {
   document.querySelectorAll("[data-kpi-context]").forEach(node => { node.hidden = !Object.hasOwn(kpaNames, state.activeKpa); });
   updateMapsVisibility();
 }
-// Published runs of 06/11/2026: one site per condition; highlight the one on screen.
+// Published operating conditions of the final Product 4 campaign: one site per condition; highlight the one on screen.
 function markRunMenu(model) {
   const kind = (model?.runs || []).find(run => run.metadata)?.metadata?.disturbance || "nominal";
   for (const link of document.querySelectorAll("[data-run-link]")) {
@@ -454,11 +466,12 @@ function renderSelectedRun() {
   renderMetrics(run.dashboard);
   renderEvtolAirport(run.dashboard);
   renderCharts(run.dashboard);
-  renderCapacity(run.dashboard);
+  for (const panel of cardPanels) applyKpiSelection(panel, document.getElementById(`select-kpi-${panel}`).value);
   setText("replica-universe", `Cenário ${run.metadata?.scenario_key || run.name} · Média de ${run.replica_count || 1} réplicas. Indicadores sem cálculo ou dados disponíveis são identificados como indisponíveis.`);
 }
 document.addEventListener("DOMContentLoaded", () => {
   initMaps();
+  initKpiPickers();
   document.getElementById("scenario-load-retry").addEventListener("click", renderSelectedRun);
   document.getElementById("run-select").addEventListener("change", event => {
     state.activeRunIndex = Number(event.target.value); populateScenarioFilters(); renderSelectedRun();
