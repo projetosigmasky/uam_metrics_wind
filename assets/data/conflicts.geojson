@@ -187,20 +187,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 38054.0,
+        "simt": 38051.0,
         "start_simt": 38051.0,
         "end_simt": 38061.0,
         "duration_s": 11.0,
         "id_a": "EC1.1_0069",
         "id_b": "HP100_0038",
-        "dist_h_m": 1416.6277632171973,
-        "dist_v_m": 0.016514999999913016,
-        "horizontal_ratio": 0.7649177987133895,
-        "vertical_ratio": 0.0001083661417317127,
+        "dist_h_m": 1308.5781916154142,
+        "dist_v_m": 6.392367000000036,
+        "horizontal_ratio": 0.7065756974165304,
+        "vertical_ratio": 0.04194466535433094,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0001083661417317127,
+        "severity_ratio": 0.04194466535433094,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -208,39 +208,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.68506961,
-          -23.587202204999997,
-          858.0037425
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 38055.0,
-        "start_simt": 38040.0,
-        "end_simt": 38070.0,
-        "duration_s": 31.0,
-        "id_a": "EC1.1_0069",
-        "id_b": "HP100_0037",
-        "dist_h_m": 1574.9547593063705,
-        "dist_v_m": 0.6818269999999984,
-        "horizontal_ratio": 0.8504075374224463,
-        "vertical_ratio": 0.004473930446194215,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.004473930446194215,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.684577745,
-          -23.588713265,
-          859.4869914999999
+          -46.68515155,
+          -23.588091974999998,
+          861.2081834999999
         ]
       }
     },
@@ -271,6 +241,36 @@
           -46.69120198,
           -23.591248555,
           858.579039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 38059.0,
+        "start_simt": 38040.0,
+        "end_simt": 38070.0,
+        "duration_s": 31.0,
+        "id_a": "EC1.1_0069",
+        "id_b": "HP100_0037",
+        "dist_h_m": 1636.4370217067842,
+        "dist_v_m": 1.601391000000035,
+        "horizontal_ratio": 0.8836053032973997,
+        "vertical_ratio": 0.01050781496063015,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.01050781496063015,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.684160455,
+          -23.587449815,
+          885.2484225000001
         ]
       }
     },
@@ -427,20 +427,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 43292.0,
+        "simt": 43276.0,
         "start_simt": 43276.0,
         "end_simt": 43314.0,
         "duration_s": 39.0,
         "id_a": "EC1.1_0036",
         "id_b": "HP100_0057",
-        "dist_h_m": 875.205062638165,
-        "dist_v_m": 118.87753900000007,
-        "horizontal_ratio": 0.4725729279903699,
-        "vertical_ratio": 0.7800363451443574,
+        "dist_h_m": 1783.9365567842694,
+        "dist_v_m": 58.68699000000004,
+        "horizontal_ratio": 0.963248680769044,
+        "vertical_ratio": 0.3850852362204727,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.4725729279903699,
+        "severity_ratio": 0.3850852362204727,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -448,9 +448,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.667016825000005,
-          -23.56944204,
-          942.4443695
+          -46.66535904,
+          -23.570729645,
+          928.6822950000001
         ]
       }
     },
@@ -939,8 +939,8 @@
       "properties": {
         "simt": 49552.0,
         "start_simt": 49552.0,
-        "end_simt": 49660.0,
-        "duration_s": 109.0,
+        "end_simt": 49659.0,
+        "duration_s": 108.0,
         "id_a": "EC1.1_0072",
         "id_b": "EC1.1_0095",
         "dist_h_m": 112.5828595298237,
@@ -967,20 +967,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 49567.0,
+        "simt": 49570.0,
         "start_simt": 49555.0,
         "end_simt": 49591.0,
         "duration_s": 37.0,
         "id_a": "EC1.1_0072",
         "id_b": "HP100_0088",
-        "dist_h_m": 392.38027634406,
-        "dist_v_m": 0.8833650000000262,
-        "horizontal_ratio": 0.2118683997538121,
-        "vertical_ratio": 0.005796358267716707,
+        "dist_h_m": 543.8511487222029,
+        "dist_v_m": 1.0512330000000247,
+        "horizontal_ratio": 0.29365612781976397,
+        "vertical_ratio": 0.006897854330708823,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.005796358267716707,
+        "severity_ratio": 0.006897854330708823,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -988,9 +988,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.683361765,
-          -23.58653542,
-          835.5647624999999
+          -46.683567284999995,
+          -23.586141945,
+          849.8974635
         ]
       }
     },
@@ -1027,20 +1027,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 49585.0,
+        "simt": 49598.0,
         "start_simt": 49585.0,
-        "end_simt": 49644.0,
-        "duration_s": 60.0,
+        "end_simt": 49643.0,
+        "duration_s": 59.0,
         "id_a": "EC1.1_0037",
         "id_b": "EC1.1_0095",
-        "dist_h_m": 1822.2029231291617,
-        "dist_v_m": 12.439650000000029,
-        "horizontal_ratio": 0.9839108656204977,
-        "vertical_ratio": 0.08162500000000018,
+        "dist_h_m": 868.5446773562775,
+        "dist_v_m": 0.04444999999998345,
+        "horizontal_ratio": 0.46897660764377835,
+        "vertical_ratio": 0.00029166666666655805,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.08162500000000018,
+        "severity_ratio": 0.00029166666666655805,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1048,29 +1048,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.670814295,
-          -23.576047545,
-          889.225425
+          -46.67105531,
+          -23.575873805,
+          928.443025
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 49593.0,
+        "simt": 49602.0,
         "start_simt": 49587.0,
         "end_simt": 49635.0,
         "duration_s": 49.0,
         "id_a": "EC1.1_0037",
         "id_b": "EC1.1_0072",
-        "dist_h_m": 1330.0362778751748,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.7181621370816279,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 651.6986389002594,
+        "dist_v_m": 1.1244870000000446,
+        "horizontal_ratio": 0.3518891138770299,
+        "vertical_ratio": 0.007378523622047536,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.007378523622047536,
         "is_nmac": true,
         "is_mac": false,
         "event_class": "nmac"
@@ -1078,29 +1078,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.67060951,
-          -23.576973940000002,
-          883.0056
+          -46.67062573,
+          -23.57699417,
+          928.9830435
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 49679.0,
+        "simt": 49712.0,
         "start_simt": 49667.0,
-        "end_simt": 49778.0,
-        "duration_s": 112.0,
+        "end_simt": 49726.0,
+        "duration_s": 60.0,
         "id_a": "EC1.1_0006",
         "id_b": "EC1.1_0108",
-        "dist_h_m": 990.103251175981,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.534612986596102,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 502.1264634761137,
+        "dist_v_m": 120.73906800000009,
+        "horizontal_ratio": 0.27112660014908946,
+        "vertical_ratio": 0.7922511023622053,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.27112660014908946,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1108,9 +1108,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.75036973,
-          -23.523501959999997,
-          1005.84
+          -46.749653765000005,
+          -23.532121715,
+          945.470466
         ]
       }
     },
@@ -1147,20 +1147,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 49717.0,
+        "simt": 49726.0,
         "start_simt": 49717.0,
-        "end_simt": 49758.0,
-        "duration_s": 42.0,
+        "end_simt": 49726.0,
+        "duration_s": 10.0,
         "id_a": "EC1.1_0108",
         "id_b": "HP100_0088",
-        "dist_h_m": 1831.3223311761533,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9888349520389597,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 1120.874196877471,
+        "dist_v_m": 150.71214200000009,
+        "horizontal_ratio": 0.6052236484219605,
+        "vertical_ratio": 0.9889248162729664,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.6052236484219605,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1168,9 +1168,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.743412455,
-          -23.53725129,
-          1005.84
+          -46.74457304,
+          -23.537009145,
+          930.483929
         ]
       }
     },
@@ -1447,20 +1447,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 52267.0,
+        "simt": 52260.0,
         "start_simt": 52244.0,
         "end_simt": 52293.0,
         "duration_s": 50.0,
         "id_a": "EC1.1_0073",
         "id_b": "HP100_0099",
-        "dist_h_m": 299.8264604067668,
-        "dist_v_m": 93.970054,
-        "horizontal_ratio": 0.16189333715268184,
-        "vertical_ratio": 0.6166014041994751,
+        "dist_h_m": 603.3281749492537,
+        "dist_v_m": 1.372865000000047,
+        "horizontal_ratio": 0.32577115278037455,
+        "vertical_ratio": 0.009008300524934692,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.16189333715268184,
+        "severity_ratio": 0.009008300524934692,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1468,9 +1468,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.66594791,
-          -23.5706403,
-          929.9906269999999
+          -46.66552792,
+          -23.57082983,
+          955.5364615
         ]
       }
     },
@@ -1597,20 +1597,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 52978.0,
+        "simt": 52972.0,
         "start_simt": 52959.0,
         "end_simt": 52988.0,
         "duration_s": 30.0,
         "id_a": "EC1.1_0007",
         "id_b": "HP100_0104",
-        "dist_h_m": 1649.6581734825525,
-        "dist_v_m": 1.8113329999999905,
-        "horizontal_ratio": 0.8907441541482465,
-        "vertical_ratio": 0.011885387139107549,
+        "dist_h_m": 1606.6796536962731,
+        "dist_v_m": 1.8746119999999564,
+        "horizontal_ratio": 0.8675376099871885,
+        "vertical_ratio": 0.012300603674540396,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.011885387139107549,
+        "severity_ratio": 0.012300603674540396,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1618,9 +1618,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.683955569999995,
-          -23.584020235,
-          906.9656525
+          -46.685237349999994,
+          -23.584132135,
+          889.2173720000001
         ]
       }
     },
@@ -1807,20 +1807,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 57313.0,
+        "simt": 57312.0,
         "start_simt": 57280.0,
-        "end_simt": 57313.0,
-        "duration_s": 34.0,
+        "end_simt": 57312.0,
+        "duration_s": 33.0,
         "id_a": "EC1.1_0074",
         "id_b": "HP100_0122",
-        "dist_h_m": 1787.0457082516302,
-        "dist_v_m": 61.78407000000004,
-        "horizontal_ratio": 0.9649274882568197,
-        "vertical_ratio": 0.40540728346456717,
+        "dist_h_m": 1775.1868866533205,
+        "dist_v_m": 65.72838999999999,
+        "horizontal_ratio": 0.9585242368538448,
+        "vertical_ratio": 0.4312886482939632,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.40540728346456717,
+        "severity_ratio": 0.4312886482939632,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -1828,9 +1828,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.660662755000004,
-          -23.568382375,
-          913.897635
+          -46.660497455,
+          -23.56852412,
+          915.869795
         ]
       }
     },
@@ -2233,14 +2233,14 @@
         "duration_s": 32.0,
         "id_a": "EC1.1_0042",
         "id_b": "HP100_0166",
-        "dist_h_m": 438.0177757708906,
-        "dist_v_m": 2.624486999999931,
-        "horizontal_ratio": 0.23651067806203596,
-        "vertical_ratio": 0.01722104330708616,
+        "dist_h_m": 441.83319384370105,
+        "dist_v_m": 2.9201189999999997,
+        "horizontal_ratio": 0.2385708390084779,
+        "vertical_ratio": 0.01916088582677165,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.01722104330708616,
+        "severity_ratio": 0.01916088582677165,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -2248,9 +2248,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.678588535,
-          -23.58290036,
-          867.7984544999999
+          -46.678603429999995,
+          -23.58291551,
+          867.6506385
         ]
       }
     },
@@ -2317,30 +2317,30 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 69104.0,
+        "simt": 69154.0,
         "start_simt": 69081.0,
         "end_simt": 69154.0,
         "duration_s": 74.0,
         "id_a": "EC1.1_0012",
         "id_b": "HP100_0173",
-        "dist_h_m": 1288.6296453942916,
-        "dist_v_m": 0.3937459999999646,
-        "horizontal_ratio": 0.6958043441653843,
-        "vertical_ratio": 0.0025836351706034423,
+        "dist_h_m": 72.27531868129552,
+        "dist_v_m": 0.0,
+        "horizontal_ratio": 0.039025550043896066,
+        "vertical_ratio": 0.0,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0025836351706034423,
-        "is_nmac": false,
+        "severity_ratio": 0.0,
+        "is_nmac": true,
         "is_mac": false,
-        "event_class": "lowc"
+        "event_class": "nmac"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.766403055,
-          -23.485159235,
-          990.074243
+          -46.780731505,
+          -23.47851164,
+          793.0896
         ]
       }
     },
@@ -3067,20 +3067,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 71992.0,
+        "simt": 71980.0,
         "start_simt": 71954.0,
         "end_simt": 72006.0,
         "duration_s": 53.0,
         "id_a": "EC1.1_0052",
         "id_b": "EC1.1_0116",
-        "dist_h_m": 952.2806633425168,
-        "dist_v_m": 0.514507999999978,
-        "horizontal_ratio": 0.5141904229711214,
-        "vertical_ratio": 0.0033760367454066798,
+        "dist_h_m": 238.3956970421286,
+        "dist_v_m": 0.6063280000000759,
+        "horizontal_ratio": 0.12872337853246685,
+        "vertical_ratio": 0.003978530183727532,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0033760367454066798,
+        "severity_ratio": 0.003978530183727532,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -3088,9 +3088,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.819466185,
-          -23.555903365,
-          947.159846
+          -46.819373334999995,
+          -23.555218009999997,
+          933.231136
         ]
       }
     },
@@ -3157,20 +3157,50 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 72234.0,
+        "simt": 72192.0,
+        "start_simt": 72184.0,
+        "end_simt": 72192.0,
+        "duration_s": 9.0,
+        "id_a": "EC1.1_0109",
+        "id_b": "EC1.1_0136",
+        "dist_h_m": 291.08422804674194,
+        "dist_v_m": 2.1719679999999926,
+        "horizontal_ratio": 0.15717290931249564,
+        "vertical_ratio": 0.014251758530183678,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.014251758530183678,
+        "is_nmac": true,
+        "is_mac": false,
+        "event_class": "nmac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.736257235,
+          -23.54548727,
+          744.3344340000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 72223.0,
         "start_simt": 72201.0,
         "end_simt": 72234.0,
         "duration_s": 34.0,
         "id_a": "EC1.1_0160",
         "id_b": "EC1.1_0186",
-        "dist_h_m": 1842.5233439517735,
-        "dist_v_m": 51.232689999999934,
-        "horizontal_ratio": 0.9948830150927503,
-        "vertical_ratio": 0.33617250656167935,
+        "dist_h_m": 1480.6110280984672,
+        "dist_v_m": 1.262051999999926,
+        "horizontal_ratio": 0.7994659978933408,
+        "vertical_ratio": 0.008281181102361718,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.33617250656167935,
+        "severity_ratio": 0.008281181102361718,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -3178,9 +3208,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.66280601,
-          -23.611783074999998,
-          843.699545
+          -46.66118904,
+          -23.61161051,
+          891.4706160000001
         ]
       }
     },
@@ -3578,6 +3608,36 @@
       "type": "Feature",
       "properties": {
         "simt": 72586.0,
+        "start_simt": 72569.0,
+        "end_simt": 72619.0,
+        "duration_s": 51.0,
+        "id_a": "EC1.1_0113",
+        "id_b": "EC1.1_0148",
+        "dist_h_m": 829.1924180866123,
+        "dist_v_m": 0.7827620000000479,
+        "horizontal_ratio": 0.44772808751976906,
+        "vertical_ratio": 0.005136233595800839,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.005136233595800839,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.768176425,
+          -23.4873626,
+          968.588975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 72586.0,
         "start_simt": 72586.0,
         "end_simt": 72623.0,
         "duration_s": 38.0,
@@ -3697,36 +3757,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 72619.0,
-        "start_simt": 72569.0,
-        "end_simt": 72619.0,
-        "duration_s": 51.0,
-        "id_a": "EC1.1_0113",
-        "id_b": "EC1.1_0148",
-        "dist_h_m": 1845.3907021941072,
-        "dist_v_m": 0.0393699999999626,
-        "horizontal_ratio": 0.9964312646836432,
-        "vertical_ratio": 0.00025833333333308793,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.00025833333333308793,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.766684555,
-          -23.485378065,
-          975.379685
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 72626.0,
         "start_simt": 72626.0,
         "end_simt": 72665.0,
@@ -3787,20 +3817,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 72655.0,
-        "start_simt": 72648.0,
-        "end_simt": 72655.0,
-        "duration_s": 8.0,
-        "id_a": "EC1.1_0125",
-        "id_b": "HP100_0195",
-        "dist_h_m": 1846.3900979414857,
-        "dist_v_m": 1.8155649999999923,
-        "horizontal_ratio": 0.996970895216785,
-        "vertical_ratio": 0.011913156167978951,
+        "simt": 72643.0,
+        "start_simt": 72643.0,
+        "end_simt": 72643.0,
+        "duration_s": 1.0,
+        "id_a": "EC1.1_0148",
+        "id_b": "HP100_0193",
+        "dist_h_m": 1839.0276232511897,
+        "dist_v_m": 150.67090400000006,
+        "horizontal_ratio": 0.992995476917489,
+        "vertical_ratio": 0.9886542257217852,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.011913156167978951,
+        "severity_ratio": 0.9886542257217852,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -3808,29 +3838,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.67883788,
-          -23.58635341,
-          853.3127325
+          -46.769757725,
+          -23.483617345,
+          919.422096
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 72666.0,
-        "start_simt": 72643.0,
-        "end_simt": 72666.0,
-        "duration_s": 24.0,
-        "id_a": "EC1.1_0148",
-        "id_b": "HP100_0193",
-        "dist_h_m": 1021.3907164872321,
-        "dist_v_m": 79.30785400000002,
-        "horizontal_ratio": 0.5515068663537971,
-        "vertical_ratio": 0.5203927427821523,
+        "simt": 72651.0,
+        "start_simt": 72648.0,
+        "end_simt": 72655.0,
+        "duration_s": 8.0,
+        "id_a": "EC1.1_0125",
+        "id_b": "HP100_0195",
+        "dist_h_m": 1832.0357279305438,
+        "dist_v_m": 2.110820999999987,
+        "horizontal_ratio": 0.989220155470056,
+        "vertical_ratio": 0.013850531496062907,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.5203927427821523,
+        "severity_ratio": 0.013850531496062907,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -3838,9 +3868,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.776000315,
-          -23.47851352,
-          895.673297
+          -46.679540785,
+          -23.587048715,
+          831.5655045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 72667.0,
+        "start_simt": 72665.0,
+        "end_simt": 72667.0,
+        "duration_s": 3.0,
+        "id_a": "EC1.1_0148",
+        "id_b": "HP100_0193",
+        "dist_h_m": 995.0633248704731,
+        "dist_v_m": 133.73762399999998,
+        "horizontal_ratio": 0.5372912121330848,
+        "vertical_ratio": 0.877543464566929,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.5372912121330848,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.776236499999996,
+          -23.478418814999998,
+          859.958412
         ]
       }
     },
@@ -4628,19 +4688,19 @@
       "type": "Feature",
       "properties": {
         "simt": 73193.0,
-        "start_simt": 73162.0,
+        "start_simt": 73163.0,
         "end_simt": 73193.0,
-        "duration_s": 32.0,
+        "duration_s": 31.0,
         "id_a": "EC1.1_0113",
         "id_b": "EC1.1_0153",
-        "dist_h_m": 15.309963155968449,
-        "dist_v_m": 25.304750000000013,
-        "horizontal_ratio": 0.008266718766721625,
-        "vertical_ratio": 0.16604166666666675,
+        "dist_h_m": 17.347430078385734,
+        "dist_v_m": 1.5823110000000042,
+        "horizontal_ratio": 0.009366862893296832,
+        "vertical_ratio": 0.010382618110236249,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.008266718766721625,
+        "severity_ratio": 0.009366862893296832,
         "is_nmac": true,
         "is_mac": false,
         "event_class": "nmac"
@@ -4648,9 +4708,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.65639783,
-          -23.62606419,
-          815.495575
+          -46.656408850000005,
+          -23.626069715,
+          803.6343555000001
         ]
       }
     },
@@ -4723,14 +4783,14 @@
         "duration_s": 35.0,
         "id_a": "EC1.1_0044",
         "id_b": "HP100_0198",
-        "dist_h_m": 1847.6350936997303,
-        "dist_v_m": 69.79104900000004,
-        "horizontal_ratio": 0.9976431391467226,
-        "vertical_ratio": 0.45794651574803175,
+        "dist_h_m": 1847.6379036119026,
+        "dist_v_m": 66.47868900000003,
+        "horizontal_ratio": 0.9976446563779172,
+        "vertical_ratio": 0.43621187007874035,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.45794651574803175,
+        "severity_ratio": 0.43621187007874035,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -4738,9 +4798,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.663896935,
-          -23.569096865,
-          917.9011244999999
+          -46.6638968,
+          -23.569097,
+          919.5573045
         ]
       }
     },
@@ -4837,15 +4897,15 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73288.0,
+        "simt": 73287.0,
         "start_simt": 73285.0,
-        "end_simt": 73292.0,
-        "duration_s": 8.0,
+        "end_simt": 73290.0,
+        "duration_s": 6.0,
         "id_a": "EC1.1_0093",
         "id_b": "EC1.1_0163",
-        "dist_h_m": 84.03318901621178,
+        "dist_h_m": 63.16574478947634,
         "dist_v_m": 0.0,
-        "horizontal_ratio": 0.04537429212538433,
+        "horizontal_ratio": 0.03410677364442567,
         "vertical_ratio": 0.0,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
@@ -4858,9 +4918,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.656838455,
-          -23.626157275,
+          -46.65673739,
+          -23.626083270000002,
           802.8432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 73300.0,
+        "start_simt": 73300.0,
+        "end_simt": 73340.0,
+        "duration_s": 41.0,
+        "id_a": "EC1.1_0017",
+        "id_b": "HP100_0196",
+        "dist_h_m": 1840.1075092155363,
+        "dist_v_m": 3.893126000000052,
+        "horizontal_ratio": 0.9935785686908943,
+        "vertical_ratio": 0.025545446194226062,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.025545446194226062,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.81689479,
+          -23.56189784,
+          907.5356810000001
         ]
       }
     },
@@ -4921,36 +5011,6 @@
           -46.49117991999999,
           -23.48696279,
           1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 73330.0,
-        "start_simt": 73300.0,
-        "end_simt": 73340.0,
-        "duration_s": 41.0,
-        "id_a": "EC1.1_0017",
-        "id_b": "HP100_0196",
-        "dist_h_m": 492.0228481335058,
-        "dist_v_m": 103.57738199999994,
-        "horizontal_ratio": 0.2656710843053487,
-        "vertical_ratio": 0.679641614173228,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.2656710843053487,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.824651579999994,
-          -23.564326360000003,
-          841.830291
         ]
       }
     },
@@ -5023,14 +5083,14 @@
         "duration_s": 19.0,
         "id_a": "EC1.1_0044",
         "id_b": "EC1.1_0100",
-        "dist_h_m": 161.36797181595833,
-        "dist_v_m": 0.12183900000002268,
-        "horizontal_ratio": 0.08713173424187814,
-        "vertical_ratio": 0.0007994685039371567,
+        "dist_h_m": 165.7075110346554,
+        "dist_v_m": 0.49987099999998463,
+        "horizontal_ratio": 0.08947489796687656,
+        "vertical_ratio": 0.003279993438320109,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0007994685039371567,
+        "severity_ratio": 0.003279993438320109,
         "is_nmac": true,
         "is_mac": false,
         "event_class": "nmac"
@@ -5038,9 +5098,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.683711075000005,
-          -23.589054644999997,
-          829.3443305000001
+          -46.683726415,
+          -23.58906939,
+          829.1553145
         ]
       }
     },
@@ -5257,6 +5317,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 73489.0,
+        "start_simt": 73479.0,
+        "end_simt": 73526.0,
+        "duration_s": 48.0,
+        "id_a": "EC1.1_0155",
+        "id_b": "EC1.1_0194",
+        "dist_h_m": 1203.2422431866075,
+        "dist_v_m": 1.1894600000000537,
+        "horizontal_ratio": 0.6496988354139349,
+        "vertical_ratio": 0.007804855643044972,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.007804855643044972,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.652752015000004,
+          -23.52740678,
+          942.237716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 73491.0,
         "start_simt": 73463.0,
         "end_simt": 73531.0,
@@ -5280,36 +5370,6 @@
         "coordinates": [
           -46.64868377,
           -23.52702719,
-          944.88
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 73491.0,
-        "start_simt": 73479.0,
-        "end_simt": 73526.0,
-        "duration_s": 48.0,
-        "id_a": "EC1.1_0155",
-        "id_b": "EC1.1_0194",
-        "dist_h_m": 1047.4162273782702,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.565559518022824,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.652634925,
-          -23.527521735,
           944.88
         ]
       }
@@ -5528,44 +5588,14 @@
       "type": "Feature",
       "properties": {
         "simt": 73616.0,
-        "start_simt": 73605.0,
-        "end_simt": 73616.0,
-        "duration_s": 12.0,
-        "id_a": "EC1.1_0100",
-        "id_b": "EC1.1_0155",
-        "dist_h_m": 1823.948666259276,
-        "dist_v_m": 123.52547000000004,
-        "horizontal_ratio": 0.984853491500689,
-        "vertical_ratio": 0.8105345800524937,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.8105345800524937,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.63791262,
-          -23.515959995,
-          784.748335
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 73616.0,
         "start_simt": 73616.0,
-        "end_simt": 73616.0,
-        "duration_s": 1.0,
+        "end_simt": 73617.0,
+        "duration_s": 2.0,
         "id_a": "EC1.1_0155",
         "id_b": "HP100_0199",
-        "dist_h_m": 9.892573248146915,
+        "dist_h_m": 11.943704018382137,
         "dist_v_m": 0.0,
-        "horizontal_ratio": 0.0053415622290210124,
+        "horizontal_ratio": 0.006449084243186899,
         "vertical_ratio": 0.0,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
@@ -5578,9 +5608,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.633026565,
-          -23.50903722,
+          -46.633032035,
+          -23.50904496,
           722.9856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 73617.0,
+        "start_simt": 73591.0,
+        "end_simt": 73617.0,
+        "duration_s": 27.0,
+        "id_a": "EC1.1_0100",
+        "id_b": "EC1.1_0155",
+        "dist_h_m": 1810.1581118235806,
+        "dist_v_m": 85.68071900000007,
+        "horizontal_ratio": 0.9774071878097087,
+        "vertical_ratio": 0.5622094422572183,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.5622094422572183,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.637818425000006,
+          -23.515831884999997,
+          765.8259595
         ]
       }
     },
@@ -5617,30 +5677,30 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73639.0,
+        "simt": 73633.0,
         "start_simt": 73616.0,
-        "end_simt": 73661.0,
-        "duration_s": 46.0,
+        "end_simt": 73660.0,
+        "duration_s": 45.0,
         "id_a": "EC1.1_0100",
         "id_b": "HP100_0199",
-        "dist_h_m": 300.0433852480184,
-        "dist_v_m": 2.3832170000000588,
-        "horizontal_ratio": 0.1620104671965542,
-        "vertical_ratio": 0.015637906824147365,
+        "dist_h_m": 702.8265478876718,
+        "dist_v_m": 1.5341519999999491,
+        "horizontal_ratio": 0.3794959761812483,
+        "vertical_ratio": 0.010066614173228012,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.015637906824147365,
-        "is_nmac": true,
+        "severity_ratio": 0.010066614173228012,
+        "is_nmac": false,
         "is_mac": false,
-        "event_class": "nmac"
+        "event_class": "lowc"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.638762795000005,
-          -23.517240295,
-          789.2826785
+          -46.638538735,
+          -23.51690469,
+          767.259243
         ]
       }
     },
@@ -5677,20 +5737,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73742.0,
+        "simt": 73741.0,
         "start_simt": 73715.0,
         "end_simt": 73788.0,
         "duration_s": 74.0,
         "id_a": "EC1.1_0129",
         "id_b": "EC1.1_0163",
-        "dist_h_m": 500.5136684630006,
-        "dist_v_m": 0.9936579999999822,
-        "horizontal_ratio": 0.2702557605091796,
-        "vertical_ratio": 0.006520065616797783,
+        "dist_h_m": 536.2445680348146,
+        "dist_v_m": 1.6488779999999679,
+        "horizontal_ratio": 0.28954890282657375,
+        "vertical_ratio": 0.010819409448818686,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.006520065616797783,
+        "severity_ratio": 0.010819409448818686,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -5698,9 +5758,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.81928734,
-          -23.56613864,
-          882.146821
+          -46.8192667,
+          -23.56618045,
+          880.928089
         ]
       }
     },
@@ -5767,20 +5827,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73789.0,
+        "simt": 73782.0,
         "start_simt": 73762.0,
-        "end_simt": 73829.0,
-        "duration_s": 68.0,
+        "end_simt": 73821.0,
+        "duration_s": 60.0,
         "id_a": "EC1.1_0190",
         "id_b": "EC1.1_0197",
-        "dist_h_m": 404.7272135913444,
-        "dist_v_m": 2.4095020000000886,
-        "horizontal_ratio": 0.2185352125223242,
-        "vertical_ratio": 0.015810380577428403,
+        "dist_h_m": 794.1742871820703,
+        "dist_v_m": 0.8563960000000179,
+        "horizontal_ratio": 0.42881980949355847,
+        "vertical_ratio": 0.005619396325459435,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.015810380577428403,
+        "severity_ratio": 0.005619396325459435,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -5788,9 +5848,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.64149698,
-          -23.528708375,
-          915.462199
+          -46.64062892,
+          -23.529050429999998,
+          898.662366
         ]
       }
     },
@@ -5857,20 +5917,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73799.0,
+        "simt": 73794.0,
         "start_simt": 73778.0,
-        "end_simt": 73826.0,
-        "duration_s": 49.0,
+        "end_simt": 73823.0,
+        "duration_s": 46.0,
         "id_a": "EC1.1_0190",
         "id_b": "HP100_0201",
-        "dist_h_m": 570.4845199672048,
-        "dist_v_m": 0.867163000000005,
-        "horizontal_ratio": 0.3080369978224648,
-        "vertical_ratio": 0.005690045931758563,
+        "dist_h_m": 791.6187476602177,
+        "dist_v_m": 1.8041230000000041,
+        "horizontal_ratio": 0.42743992854223417,
+        "vertical_ratio": 0.01183807742782155,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.005690045931758563,
+        "severity_ratio": 0.01183807742782155,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -5878,9 +5938,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.64173086,
-          -23.526046870000002,
-          890.8333685
+          -46.64140974,
+          -23.525840915,
+          869.5126255
         ]
       }
     },
@@ -5911,36 +5971,6 @@
           -46.644932665,
           -23.530677425,
           944.8273365
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 73842.0,
-        "start_simt": 73842.0,
-        "end_simt": 73842.0,
-        "duration_s": 1.0,
-        "id_a": "EC1.1_0164",
-        "id_b": "HP100_0199",
-        "dist_h_m": 1808.1368485788487,
-        "dist_v_m": 127.78105000000005,
-        "horizontal_ratio": 0.9763157929691407,
-        "vertical_ratio": 0.8384583333333336,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.8384583333333336,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.74216262,
-          -23.540094115,
-          941.949475
         ]
       }
     },
@@ -6097,30 +6127,30 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 73975.0,
+        "simt": 73974.0,
         "start_simt": 73974.0,
         "end_simt": 73977.0,
         "duration_s": 4.0,
         "id_a": "EC1.1_0115",
         "id_b": "EC1.1_0162",
-        "dist_h_m": 13.297216145423688,
-        "dist_v_m": 66.48577,
-        "horizontal_ratio": 0.007179922324742812,
-        "vertical_ratio": 0.43625833333333336,
+        "dist_h_m": 67.2471738456135,
+        "dist_v_m": 0.0,
+        "horizontal_ratio": 0.036310569031108804,
+        "vertical_ratio": 0.0,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.007179922324742812,
-        "is_nmac": false,
+        "severity_ratio": 0.0,
+        "is_nmac": true,
         "is_mac": false,
-        "event_class": "lowc"
+        "event_class": "nmac"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.780824515000006,
-          -23.47853916,
-          826.332485
+          -46.78079477,
+          -23.478525515,
+          793.0896
         ]
       }
     },
@@ -6457,36 +6487,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74097.0,
-        "start_simt": 74097.0,
-        "end_simt": 74174.0,
-        "duration_s": 78.0,
-        "id_a": "EC1.1_0025",
-        "id_b": "EC1.1_0057",
-        "dist_h_m": 1843.7724627583048,
-        "dist_v_m": 60.95999999999992,
-        "horizontal_ratio": 0.9955574852906613,
-        "vertical_ratio": 0.39999999999999947,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.39999999999999947,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.752851905,
-          -23.532834254999997,
-          1036.32
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 74106.0,
         "start_simt": 74104.0,
         "end_simt": 74127.0,
@@ -6519,18 +6519,18 @@
       "properties": {
         "simt": 74130.0,
         "start_simt": 74130.0,
-        "end_simt": 74130.0,
-        "duration_s": 1.0,
+        "end_simt": 74135.0,
+        "duration_s": 6.0,
         "id_a": "EC1.1_0057",
         "id_b": "HP100_0203",
-        "dist_h_m": 1815.8915950874793,
-        "dist_v_m": 150.43829400000004,
-        "horizontal_ratio": 0.9805030211055504,
-        "vertical_ratio": 0.9871279133858271,
+        "dist_h_m": 1828.2196718773928,
+        "dist_v_m": 0.9033560000000307,
+        "horizontal_ratio": 0.9871596500417887,
+        "vertical_ratio": 0.0059275328083991516,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.9805030211055504,
+        "severity_ratio": 0.0059275328083991516,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -6538,9 +6538,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.741997229999996,
-          -23.5406133,
-          923.857357
+          -46.742034765,
+          -23.540569214999998,
+          849.089888
         ]
       }
     },
@@ -6571,36 +6571,6 @@
           -46.71802737,
           -23.554840935,
           941.854225
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 74134.0,
-        "start_simt": 74101.0,
-        "end_simt": 74179.0,
-        "duration_s": 79.0,
-        "id_a": "EC1.1_0057",
-        "id_b": "EC1.1_0129",
-        "dist_h_m": 1251.5238763191794,
-        "dist_v_m": 13.61135200000001,
-        "horizontal_ratio": 0.6757688317058204,
-        "vertical_ratio": 0.0893133333333334,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0893133333333334,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.750685865,
-          -23.531254355,
-          999.5941
         ]
       }
     },
@@ -6667,20 +6637,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74170.0,
-        "start_simt": 74170.0,
-        "end_simt": 74210.0,
-        "duration_s": 41.0,
-        "id_a": "EC1.1_0129",
-        "id_b": "HP100_0205",
-        "dist_h_m": 1789.1108887151886,
-        "dist_v_m": 4.453738000000044,
-        "horizontal_ratio": 0.966042596498482,
-        "vertical_ratio": 0.029224002624672202,
+        "simt": 74158.0,
+        "start_simt": 74101.0,
+        "end_simt": 74180.0,
+        "duration_s": 80.0,
+        "id_a": "EC1.1_0057",
+        "id_b": "EC1.1_0129",
+        "dist_h_m": 1477.9121692439098,
+        "dist_v_m": 62.08907399999998,
+        "horizontal_ratio": 0.7980087306932558,
+        "vertical_ratio": 0.407408622047244,
         "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.029224002624672202,
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.407408622047244,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -6688,29 +6658,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.74169829,
-          -23.540019565,
-          1003.6131310000001
+          -46.745501090000005,
+          -23.5368455,
+          827.577063
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 74172.0,
-        "start_simt": 74152.0,
-        "end_simt": 74179.0,
-        "duration_s": 28.0,
-        "id_a": "EC1.1_0057",
+        "simt": 74170.0,
+        "start_simt": 74170.0,
+        "end_simt": 74170.0,
+        "duration_s": 1.0,
+        "id_a": "EC1.1_0129",
         "id_b": "HP100_0205",
-        "dist_h_m": 253.032357225836,
-        "dist_v_m": 83.194121,
-        "horizontal_ratio": 0.13662654277852915,
-        "vertical_ratio": 0.5458931824146981,
+        "dist_h_m": 1805.812298599989,
+        "dist_v_m": 151.38841200000002,
+        "horizontal_ratio": 0.9750606363930826,
+        "vertical_ratio": 0.993362283464567,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.13662654277852915,
+        "severity_ratio": 0.9750606363930826,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -6718,9 +6688,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.736628845,
-          -23.54501609,
-          964.2429395
+          -46.74175473,
+          -23.539964134999998,
+          930.145794
         ]
       }
     },
@@ -6817,36 +6787,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74194.0,
-        "start_simt": 74194.0,
-        "end_simt": 74220.0,
-        "duration_s": 27.0,
-        "id_a": "EC1.1_0129",
-        "id_b": "HP100_0202",
-        "dist_h_m": 1850.222617621218,
-        "dist_v_m": 42.59597800000006,
-        "horizontal_ratio": 0.9990402902922343,
-        "vertical_ratio": 0.279501167979003,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.279501167979003,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.745650035,
-          -23.5333231,
-          984.542011
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 74204.0,
         "start_simt": 74204.0,
         "end_simt": 74235.0,
@@ -6877,20 +6817,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74213.0,
-        "start_simt": 74213.0,
+        "simt": 74211.0,
+        "start_simt": 74193.0,
         "end_simt": 74220.0,
-        "duration_s": 8.0,
+        "duration_s": 28.0,
         "id_a": "EC1.1_0129",
         "id_b": "EC1.1_0151",
-        "dist_h_m": 553.0488845177833,
-        "dist_v_m": 148.33858500000008,
-        "horizontal_ratio": 0.29862250783897587,
-        "vertical_ratio": 0.973350295275591,
+        "dist_h_m": 431.0952417334816,
+        "dist_v_m": 0.8266310000000203,
+        "horizontal_ratio": 0.23277280871138314,
+        "vertical_ratio": 0.005424087926509319,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.29862250783897587,
+        "severity_ratio": 0.005424087926509319,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -6898,9 +6838,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.737785544999994,
-          -23.543215025000002,
-          847.8977425
+          -46.737733055,
+          -23.543118975,
+          769.0617655000001
         ]
       }
     },
@@ -7003,14 +6943,14 @@
         "duration_s": 11.0,
         "id_a": "EC1.1_0143",
         "id_b": "HP100_0200",
-        "dist_h_m": 1390.915271315049,
-        "dist_v_m": 1.6769050000000334,
-        "horizontal_ratio": 0.7510341637770244,
-        "vertical_ratio": 0.011003313648294181,
+        "dist_h_m": 1390.81228190297,
+        "dist_v_m": 22.016436999999996,
+        "horizontal_ratio": 0.7509785539432883,
+        "vertical_ratio": 0.14446480971128606,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.011003313648294181,
+        "severity_ratio": 0.14446480971128606,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -7018,9 +6958,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.681625215,
-          -23.585994460000002,
-          839.2611845
+          -46.681629345000005,
+          -23.585991195,
+          829.0914185
         ]
       }
     },
@@ -7117,6 +7057,66 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 74382.0,
+        "start_simt": 74349.0,
+        "end_simt": 74413.0,
+        "duration_s": 65.0,
+        "id_a": "EC1.1_0050",
+        "id_b": "EC1.1_0102",
+        "dist_h_m": 113.30599227212852,
+        "dist_v_m": 0.3485399999999572,
+        "horizontal_ratio": 0.06118034139963743,
+        "vertical_ratio": 0.0022870078740154674,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.0022870078740154674,
+        "is_nmac": true,
+        "is_mac": false,
+        "event_class": "nmac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.77174883,
+          -23.476488255,
+          880.388824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 74385.0,
+        "start_simt": 74350.0,
+        "end_simt": 74416.0,
+        "duration_s": 67.0,
+        "id_a": "EC1.1_0050",
+        "id_b": "EC1.1_0110",
+        "dist_h_m": 108.55264825507467,
+        "dist_v_m": 2.4914440000000013,
+        "horizontal_ratio": 0.058613740958463646,
+        "vertical_ratio": 0.01634805774278216,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.01634805774278216,
+        "is_nmac": true,
+        "is_mac": false,
+        "event_class": "nmac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.772601245000004,
+          -23.47661679,
+          871.697372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 74393.0,
         "start_simt": 74393.0,
         "end_simt": 74408.0,
@@ -7141,36 +7141,6 @@
           -46.690706809999995,
           -23.585360610000002,
           882.5811625
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 74396.0,
-        "start_simt": 74366.0,
-        "end_simt": 74420.0,
-        "duration_s": 55.0,
-        "id_a": "EC1.1_0050",
-        "id_b": "EC1.1_0102",
-        "dist_h_m": 507.1405733130785,
-        "dist_v_m": 2.0769359999999324,
-        "horizontal_ratio": 0.27383400286883286,
-        "vertical_ratio": 0.013628188976377508,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.013628188976377508,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.773078295000005,
-          -23.47827926,
-          914.543902
         ]
       }
     },
@@ -7237,36 +7207,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74400.0,
-        "start_simt": 74370.0,
-        "end_simt": 74420.0,
-        "duration_s": 51.0,
-        "id_a": "EC1.1_0050",
-        "id_b": "EC1.1_0110",
-        "dist_h_m": 553.5889900661397,
-        "dist_v_m": 0.9493039999999837,
-        "horizontal_ratio": 0.29891414150439505,
-        "vertical_ratio": 0.006229028871390969,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.006229028871390969,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.773612744999994,
-          -23.478099280000002,
-          905.897022
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 74406.0,
         "start_simt": 74406.0,
         "end_simt": 74446.0,
@@ -7297,10 +7237,40 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 74424.0,
+        "start_simt": 74404.0,
+        "end_simt": 74455.0,
+        "duration_s": 52.0,
+        "id_a": "EC1.1_0115",
+        "id_b": "EC1.1_0198",
+        "dist_h_m": 820.3723246409435,
+        "dist_v_m": 1.9405300000000807,
+        "horizontal_ratio": 0.44296561805666496,
+        "vertical_ratio": 0.012733136482940161,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.012733136482940161,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.640813664999996,
+          -23.521460105,
+          823.666113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 74430.0,
         "start_simt": 74349.0,
-        "end_simt": 74681.0,
-        "duration_s": 333.0,
+        "end_simt": 74669.0,
+        "duration_s": 321.0,
         "id_a": "EC1.1_0102",
         "id_b": "EC1.1_0110",
         "dist_h_m": 290.4620926009232,
@@ -7327,20 +7297,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 74432.0,
-        "start_simt": 74404.0,
-        "end_simt": 74463.0,
-        "duration_s": 60.0,
+        "simt": 74430.0,
+        "start_simt": 74412.0,
+        "end_simt": 74455.0,
+        "duration_s": 44.0,
         "id_a": "EC1.1_0115",
-        "id_b": "EC1.1_0198",
-        "dist_h_m": 444.97482686002394,
-        "dist_v_m": 0.4726780000000872,
-        "horizontal_ratio": 0.24026718512960255,
-        "vertical_ratio": 0.0031015616797905985,
+        "id_b": "HP100_0209",
+        "dist_h_m": 725.3298655444169,
+        "dist_v_m": 1.099397999999951,
+        "horizontal_ratio": 0.39164679565033306,
+        "vertical_ratio": 0.007213897637794954,
         "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0031015616797905985,
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.007213897637794954,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -7348,39 +7318,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.640657305000005,
-          -23.521481225,
-          841.244507
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 74436.0,
-        "start_simt": 74412.0,
-        "end_simt": 74461.0,
-        "duration_s": 50.0,
-        "id_a": "EC1.1_0115",
-        "id_b": "HP100_0209",
-        "dist_h_m": 351.3385852778298,
-        "dist_v_m": 0.10761000000002241,
-        "horizontal_ratio": 0.1897076594372731,
-        "vertical_ratio": 0.0007061023622048715,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0007061023622048715,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.64099229,
-          -23.52041729,
-          831.374651
+          -46.640848115,
+          -23.520185465,
+          809.9460770000001
         ]
       }
     },
@@ -7717,6 +7657,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 74556.0,
+        "start_simt": 74530.0,
+        "end_simt": 74585.0,
+        "duration_s": 56.0,
+        "id_a": "EC1.1_0133",
+        "id_b": "EC1.1_0151",
+        "dist_h_m": 246.5730381749597,
+        "dist_v_m": 0.2190579999999045,
+        "horizontal_ratio": 0.13313878951131733,
+        "vertical_ratio": 0.0014373884514429429,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.0014373884514429429,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.81947675,
+          -23.556610925,
+          927.859329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 74566.0,
         "start_simt": 74534.0,
         "end_simt": 74605.0,
@@ -7741,36 +7711,6 @@
           -46.471405815,
           -23.46309884,
           902.7462575
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 74568.0,
-        "start_simt": 74530.0,
-        "end_simt": 74585.0,
-        "duration_s": 56.0,
-        "id_a": "EC1.1_0133",
-        "id_b": "EC1.1_0151",
-        "dist_h_m": 969.5704863652425,
-        "dist_v_m": 0.31219799999996667,
-        "horizontal_ratio": 0.5235261805427875,
-        "vertical_ratio": 0.0020485433070863953,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0020485433070863953,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.819569715,
-          -23.55729723,
-          941.788699
         ]
       }
     },
@@ -7830,36 +7770,6 @@
         "coordinates": [
           -46.743854784999996,
           -23.522145615,
-          1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 74602.0,
-        "start_simt": 74602.0,
-        "end_simt": 74653.0,
-        "duration_s": 52.0,
-        "id_a": "EC1.1_0085",
-        "id_b": "EC1.1_0110",
-        "dist_h_m": 1828.0217987138892,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9870528070809337,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.743547989999996,
-          -23.521326915,
           1005.84
         ]
       }
@@ -7951,6 +7861,36 @@
           -46.472507140000005,
           -23.44515325,
           781.5809775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 74630.0,
+        "start_simt": 74602.0,
+        "end_simt": 74654.0,
+        "duration_s": 53.0,
+        "id_a": "EC1.1_0085",
+        "id_b": "EC1.1_0110",
+        "dist_h_m": 251.6378682413821,
+        "dist_v_m": 39.62622099999999,
+        "horizontal_ratio": 0.1358735789640292,
+        "vertical_ratio": 0.2600145734908135,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.1358735789640292,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.74458674,
+          -23.51939378,
+          986.0268895
         ]
       }
     },
@@ -8713,14 +8653,14 @@
         "duration_s": 6.0,
         "id_a": "EC1.1_0009",
         "id_b": "HP100_0216",
-        "dist_h_m": 1850.6378773076817,
-        "dist_v_m": 66.38834099999997,
-        "horizontal_ratio": 0.9992645125851413,
-        "vertical_ratio": 0.4356190354330706,
+        "dist_h_m": 1851.7413001197071,
+        "dist_v_m": 35.13483599999995,
+        "horizontal_ratio": 0.9998603132395827,
+        "vertical_ratio": 0.2305435433070863,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.4356190354330706,
+        "severity_ratio": 0.2305435433070863,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -8728,9 +8668,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.68657005,
-          -23.580283595,
-          916.0448925000001
+          -46.686575669999996,
+          -23.580274180000004,
+          900.41814
         ]
       }
     },
@@ -9007,20 +8947,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75161.0,
+        "simt": 75183.0,
         "start_simt": 75161.0,
         "end_simt": 75213.0,
         "duration_s": 53.0,
         "id_a": "EC1.1_0133",
         "id_b": "EC1.1_0175",
-        "dist_h_m": 1765.6354044105292,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.953366849033763,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 29.96797416628855,
+        "dist_v_m": 70.94870200000003,
+        "horizontal_ratio": 0.016181411536872865,
+        "vertical_ratio": 0.4655426640419949,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.016181411536872865,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -9028,9 +8968,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.64704469,
-          -23.530615660000002,
-          944.88
+          -46.646268840000005,
+          -23.527750165,
+          909.405649
         ]
       }
     },
@@ -9127,6 +9067,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 75208.0,
+        "start_simt": 75195.0,
+        "end_simt": 75238.0,
+        "duration_s": 44.0,
+        "id_a": "EC1.1_0002",
+        "id_b": "EC1.1_0045",
+        "dist_h_m": 545.6640445563364,
+        "dist_v_m": 1.0718699999999899,
+        "horizontal_ratio": 0.2946350132593609,
+        "vertical_ratio": 0.007033267716535367,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.007033267716535367,
+        "is_nmac": true,
+        "is_mac": false,
+        "event_class": "nmac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.66079059,
+          -23.56639135,
+          898.014615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 75213.0,
         "start_simt": 75213.0,
         "end_simt": 75248.0,
@@ -9151,36 +9121,6 @@
           -46.59974989,
           -23.546350215,
           1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75216.0,
-        "start_simt": 75195.0,
-        "end_simt": 75238.0,
-        "duration_s": 44.0,
-        "id_a": "EC1.1_0002",
-        "id_b": "EC1.1_0045",
-        "dist_h_m": 164.02592682499008,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.08856691513228405,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.660633655,
-          -23.566617855,
-          883.0056
         ]
       }
     },
@@ -9217,30 +9157,30 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75246.0,
+        "simt": 75255.0,
         "start_simt": 75229.0,
-        "end_simt": 75280.0,
-        "duration_s": 52.0,
+        "end_simt": 75281.0,
+        "duration_s": 53.0,
         "id_a": "EC1.1_0133",
         "id_b": "EC1.1_0196",
-        "dist_h_m": 442.90700156352443,
-        "dist_v_m": 0.8358859999999595,
-        "horizontal_ratio": 0.2391506487923998,
-        "vertical_ratio": 0.005484816272965614,
+        "dist_h_m": 12.59177595237196,
+        "dist_v_m": 48.59377200000006,
+        "horizontal_ratio": 0.006799015093073412,
+        "vertical_ratio": 0.3188567716535437,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.005484816272965614,
-        "is_nmac": true,
+        "severity_ratio": 0.006799015093073412,
+        "is_nmac": false,
         "is_mac": false,
-        "event_class": "nmac"
+        "event_class": "lowc"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.63643395,
-          -23.513885029999997,
-          750.689995
+          -46.636416105,
+          -23.513880165,
+          747.2824860000001
         ]
       }
     },
@@ -9307,6 +9247,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 75287.0,
+        "start_simt": 75267.0,
+        "end_simt": 75317.0,
+        "duration_s": 51.0,
+        "id_a": "EC1.1_0030",
+        "id_b": "EC1.1_0196",
+        "dist_h_m": 770.2436479711595,
+        "dist_v_m": 0.5883070000000998,
+        "horizontal_ratio": 0.41589829804058287,
+        "vertical_ratio": 0.003860282152231626,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.003860282152231626,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.64274872,
+          -23.522899775,
+          847.0445785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 75288.0,
         "start_simt": 75288.0,
         "end_simt": 75316.0,
@@ -9337,50 +9307,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75302.0,
-        "start_simt": 75267.0,
-        "end_simt": 75325.0,
-        "duration_s": 59.0,
-        "id_a": "EC1.1_0030",
-        "id_b": "EC1.1_0196",
-        "dist_h_m": 21.30077580952665,
-        "dist_v_m": 37.0035979999999,
-        "horizontal_ratio": 0.011501498817239013,
-        "vertical_ratio": 0.24280576115485497,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.011501498817239013,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.642690724999994,
-          -23.522863694999998,
-          864.3491329999999
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 75304.0,
         "start_simt": 75294.0,
         "end_simt": 75316.0,
         "duration_s": 23.0,
         "id_a": "EC1.1_0045",
         "id_b": "HP100_0218",
-        "dist_h_m": 189.43093093693253,
-        "dist_v_m": 4.154222000000004,
-        "horizontal_ratio": 0.10228451994434802,
-        "vertical_ratio": 0.027258674540682443,
+        "dist_h_m": 186.01197878480968,
+        "dist_v_m": 4.515773999999965,
+        "horizontal_ratio": 0.1004384334691197,
+        "vertical_ratio": 0.029631062992125753,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.027258674540682443,
+        "severity_ratio": 0.029631062992125753,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -9388,39 +9328,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.68396432,
-          -23.588822945,
-          838.801082
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75305.0,
-        "start_simt": 75305.0,
-        "end_simt": 75323.0,
-        "duration_s": 19.0,
-        "id_a": "EC1.1_0030",
-        "id_b": "EC1.1_0184",
-        "dist_h_m": 1848.6756663237893,
-        "dist_v_m": 123.41006199999993,
-        "horizontal_ratio": 0.9982050034145731,
-        "vertical_ratio": 0.8097773097112856,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.8097773097112856,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.637334165,
-          -23.52914756,
-          899.932365
+          -46.68397957,
+          -23.588837769999998,
+          838.620306
         ]
       }
     },
@@ -9429,8 +9339,8 @@
       "properties": {
         "simt": 75332.0,
         "start_simt": 75304.0,
-        "end_simt": 75596.0,
-        "duration_s": 293.0,
+        "end_simt": 75574.0,
+        "duration_s": 271.0,
         "id_a": "EC1.1_0184",
         "id_b": "EC1.1_0196",
         "dist_h_m": 572.5530991742135,
@@ -9609,8 +9519,8 @@
       "properties": {
         "simt": 75429.0,
         "start_simt": 75429.0,
-        "end_simt": 75577.0,
-        "duration_s": 149.0,
+        "end_simt": 75574.0,
+        "duration_s": 146.0,
         "id_a": "EC1.1_0196",
         "id_b": "HP100_0214",
         "dist_h_m": 1833.4583679164546,
@@ -9639,8 +9549,8 @@
       "properties": {
         "simt": 75430.0,
         "start_simt": 75430.0,
-        "end_simt": 75873.0,
-        "duration_s": 444.0,
+        "end_simt": 75867.0,
+        "duration_s": 438.0,
         "id_a": "EC1.1_0013",
         "id_b": "EC1.1_0022",
         "dist_h_m": 91.05250702118788,
@@ -9667,20 +9577,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75436.0,
+        "simt": 75438.0,
         "start_simt": 75424.0,
         "end_simt": 75450.0,
         "duration_s": 27.0,
         "id_a": "EC1.1_0080",
         "id_b": "HP100_0220",
-        "dist_h_m": 842.3077651311296,
-        "dist_v_m": 3.695654999999988,
-        "horizontal_ratio": 0.4548098083861391,
-        "vertical_ratio": 0.02424970472440937,
+        "dist_h_m": 954.1135833565793,
+        "dist_v_m": 0.7968370000000959,
+        "horizontal_ratio": 0.5151801206029046,
+        "vertical_ratio": 0.0052285892388457735,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.02424970472440937,
+        "severity_ratio": 0.0052285892388457735,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -9688,9 +9598,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.68366818,
-          -23.584454084999997,
-          848.8179775
+          -46.683830305,
+          -23.584388115,
+          866.5113685
         ]
       }
     },
@@ -9937,36 +9847,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75551.0,
-        "start_simt": 75551.0,
-        "end_simt": 75591.0,
-        "duration_s": 41.0,
-        "id_a": "EC1.1_0196",
-        "id_b": "HP100_0219",
-        "dist_h_m": 1768.454987584935,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9548893021516928,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.750237535,
-          -23.52986447,
-          1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 75556.0,
         "start_simt": 75556.0,
         "end_simt": 75593.0,
@@ -10057,6 +9937,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 75572.0,
+        "start_simt": 75551.0,
+        "end_simt": 75591.0,
+        "duration_s": 41.0,
+        "id_a": "EC1.1_0196",
+        "id_b": "HP100_0219",
+        "dist_h_m": 47.20515648763143,
+        "dist_v_m": 116.47125300000005,
+        "horizontal_ratio": 0.025488745403688676,
+        "vertical_ratio": 0.7642470669291341,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.025488745403688676,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.74986163,
+          -23.528271840000002,
+          947.6043735000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 75576.0,
         "start_simt": 75569.0,
         "end_simt": 75643.0,
@@ -10117,20 +10027,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75585.0,
+        "simt": 75584.0,
         "start_simt": 75554.0,
-        "end_simt": 75609.0,
-        "duration_s": 56.0,
+        "end_simt": 75591.0,
+        "duration_s": 38.0,
         "id_a": "EC1.1_0128",
         "id_b": "EC1.1_0196",
-        "dist_h_m": 705.1756564394601,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.3807643933258424,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 694.2684936276443,
+        "dist_v_m": 142.229109,
+        "horizontal_ratio": 0.37487499655920314,
+        "vertical_ratio": 0.9332618700787401,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.37487499655920314,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -10138,9 +10048,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.751070925,
-          -23.52951324,
-          1005.84
+          -46.75131864,
+          -23.529299595,
+          935.2852215
         ]
       }
     },
@@ -10569,8 +10479,8 @@
       "properties": {
         "simt": 75737.0,
         "start_simt": 75712.0,
-        "end_simt": 75944.0,
-        "duration_s": 233.0,
+        "end_simt": 75938.0,
+        "duration_s": 227.0,
         "id_a": "EC1.1_0032",
         "id_b": "EC1.1_0185",
         "dist_h_m": 1062.1692723748217,
@@ -10629,8 +10539,8 @@
       "properties": {
         "simt": 75761.0,
         "start_simt": 75735.0,
-        "end_simt": 75965.0,
-        "duration_s": 231.0,
+        "end_simt": 75938.0,
+        "duration_s": 204.0,
         "id_a": "EC1.1_0053",
         "id_b": "EC1.1_0185",
         "dist_h_m": 941.3175501382201,
@@ -10807,6 +10717,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 75816.0,
+        "start_simt": 75800.0,
+        "end_simt": 75847.0,
+        "duration_s": 48.0,
+        "id_a": "EC1.1_0022",
+        "id_b": "EC1.1_0152",
+        "dist_h_m": 536.4407358278625,
+        "dist_v_m": 1.7409390000000258,
+        "horizontal_ratio": 0.28965482496104883,
+        "vertical_ratio": 0.011423484251968673,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.011423484251968673,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.758312364999995,
+          -23.524728775,
+          941.7461425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 75825.0,
         "start_simt": 75825.0,
         "end_simt": 75862.0,
@@ -10831,36 +10771,6 @@
           -46.706933625,
           -23.51787676,
           975.36
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75845.0,
-        "start_simt": 75800.0,
-        "end_simt": 75847.0,
-        "duration_s": 48.0,
-        "id_a": "EC1.1_0022",
-        "id_b": "EC1.1_0152",
-        "dist_h_m": 1689.4992748030836,
-        "dist_v_m": 1.018212999999946,
-        "horizontal_ratio": 0.9122566278634361,
-        "vertical_ratio": 0.006681187664041641,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.006681187664041641,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.758739545,
-          -23.525824829999998,
-          1006.3491065000001
         ]
       }
     },
@@ -11107,90 +11017,30 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 75907.0,
-        "start_simt": 75876.0,
+        "simt": 75901.0,
+        "start_simt": 75872.0,
         "end_simt": 75916.0,
-        "duration_s": 41.0,
+        "duration_s": 45.0,
         "id_a": "EC1.1_0122",
         "id_b": "EC1.1_0184",
-        "dist_h_m": 585.305151340857,
-        "dist_v_m": 0.8206589999999778,
-        "horizontal_ratio": 0.3160394985641777,
-        "vertical_ratio": 0.005384901574803004,
+        "dist_h_m": 275.2506561090932,
+        "dist_v_m": 2.2088810000000194,
+        "horizontal_ratio": 0.14862346442175658,
+        "vertical_ratio": 0.014493969816273093,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.005384901574803004,
-        "is_nmac": false,
+        "severity_ratio": 0.014493969816273093,
+        "is_nmac": true,
         "is_mac": false,
-        "event_class": "lowc"
+        "event_class": "nmac"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.825140445,
-          -23.56444278,
-          865.2739795
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75908.0,
-        "start_simt": 75887.0,
-        "end_simt": 75917.0,
-        "duration_s": 31.0,
-        "id_a": "EC1.1_0022",
-        "id_b": "EC1.1_0067",
-        "dist_h_m": 242.59671471212127,
-        "dist_v_m": 77.93164999999999,
-        "horizontal_ratio": 0.1309917466048171,
-        "vertical_ratio": 0.5113625328083988,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.1309917466048171,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.73724149,
-          -23.544348579999998,
-          966.874175
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75923.0,
-        "start_simt": 75923.0,
-        "end_simt": 75971.0,
-        "duration_s": 49.0,
-        "id_a": "EC1.1_0067",
-        "id_b": "EC1.1_0185",
-        "dist_h_m": 1809.5004714047195,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9770520903913172,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.745832995,
-          -23.531523354999997,
-          1005.84
+          -46.824996475,
+          -23.564406425,
+          850.7280905
         ]
       }
     },
@@ -11257,6 +11107,36 @@
     {
       "type": "Feature",
       "properties": {
+        "simt": 75944.0,
+        "start_simt": 75923.0,
+        "end_simt": 75944.0,
+        "duration_s": 22.0,
+        "id_a": "EC1.1_0067",
+        "id_b": "EC1.1_0185",
+        "dist_h_m": 213.2611859779244,
+        "dist_v_m": 149.51750800000002,
+        "horizontal_ratio": 0.11515182828181664,
+        "vertical_ratio": 0.9810860104986877,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.11515182828181664,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.74863589,
+          -23.531041345,
+          947.0616580000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "simt": 75950.0,
         "start_simt": 75930.0,
         "end_simt": 76141.0,
@@ -11281,36 +11161,6 @@
           -46.749909405,
           -23.52650443,
           1036.32
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 75970.0,
-        "start_simt": 75963.0,
-        "end_simt": 76001.0,
-        "duration_s": 39.0,
-        "id_a": "EC1.1_0185",
-        "id_b": "HP100_0223",
-        "dist_h_m": 1551.3315239190272,
-        "dist_v_m": 27.643475999999964,
-        "horizontal_ratio": 0.8376520107554143,
-        "vertical_ratio": 0.18138763779527534,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.18138763779527534,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.74910886,
-          -23.54390116,
-          993.244632
         ]
       }
     },
@@ -11947,20 +11797,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 76744.0,
+        "simt": 76738.0,
         "start_simt": 76722.0,
         "end_simt": 76752.0,
         "duration_s": 31.0,
         "id_a": "EC1.1_0144",
         "id_b": "HP100_0228",
-        "dist_h_m": 1596.6137513845067,
-        "dist_v_m": 2.5806850000000168,
-        "horizontal_ratio": 0.8621024575510295,
-        "vertical_ratio": 0.016933628608923994,
+        "dist_h_m": 1463.43573689965,
+        "dist_v_m": 0.6279919999999493,
+        "horizontal_ratio": 0.7901920825592063,
+        "vertical_ratio": 0.0041206824146978295,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.016933628608923994,
+        "severity_ratio": 0.0041206824146978295,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -11968,9 +11818,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.683578345,
-          -23.583551145,
-          893.0530745000001
+          -46.68506885,
+          -23.583707314999998,
+          872.457773
         ]
       }
     },
@@ -12067,20 +11917,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 76917.0,
+        "simt": 76924.0,
         "start_simt": 76909.0,
         "end_simt": 76976.0,
         "duration_s": 68.0,
         "id_a": "EC1.1_0111",
         "id_b": "HP100_0227",
-        "dist_h_m": 1276.6427403333164,
-        "dist_v_m": 2.33921399999997,
-        "horizontal_ratio": 0.6893319332253328,
-        "vertical_ratio": 0.01534917322834626,
+        "dist_h_m": 782.7831589632498,
+        "dist_v_m": 0.447496000000001,
+        "horizontal_ratio": 0.42266909231276983,
+        "vertical_ratio": 0.002936325459317592,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.01534917322834626,
+        "severity_ratio": 0.002936325459317592,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12088,29 +11938,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.736584050000005,
-          -23.51494112,
-          1000.975623
+          -46.735496795,
+          -23.514988385,
+          977.717348
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 76957.0,
+        "simt": 76983.0,
         "start_simt": 76955.0,
         "end_simt": 77011.0,
         "duration_s": 57.0,
         "id_a": "EC1.1_0029",
         "id_b": "EC1.1_0111",
-        "dist_h_m": 1717.9897309326136,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9276402434841327,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 169.70105161185913,
+        "dist_v_m": 55.093800999999985,
+        "horizontal_ratio": 0.09163123737141422,
+        "vertical_ratio": 0.3615078805774277,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.09163123737141422,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12118,39 +11968,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.74705014,
-          -23.52123588,
-          1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 77020.0,
-        "start_simt": 77020.0,
-        "end_simt": 77066.0,
-        "duration_s": 47.0,
-        "id_a": "EC1.1_0111",
-        "id_b": "EC1.1_0157",
-        "dist_h_m": 1848.6191983613396,
-        "dist_v_m": 11.51762999999994,
-        "horizontal_ratio": 0.998174513154071,
-        "vertical_ratio": 0.0755749999999996,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0755749999999996,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.751948345,
-          -23.540111895,
-          1011.5988150000001
+          -46.746923595,
+          -23.521614640000003,
+          978.2930995
         ]
       }
     },
@@ -12217,20 +12037,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 77221.0,
-        "start_simt": 77205.0,
-        "end_simt": 77231.0,
-        "duration_s": 27.0,
+        "simt": 77227.0,
+        "start_simt": 77227.0,
+        "end_simt": 77273.0,
+        "duration_s": 47.0,
         "id_a": "EC1.1_0081",
-        "id_b": "HP100_0229",
-        "dist_h_m": 1642.1034414906537,
-        "dist_v_m": 122.83440000000007,
-        "horizontal_ratio": 0.8866649252109361,
-        "vertical_ratio": 0.8060000000000005,
+        "id_b": "HP100_0231",
+        "dist_h_m": 1784.3345284339962,
+        "dist_v_m": 19.370466999999962,
+        "horizontal_ratio": 0.9634635682688965,
+        "vertical_ratio": 0.1271028018372701,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.8060000000000005,
+        "severity_ratio": 0.1271028018372701,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12238,9 +12058,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.674761515,
-          -23.573893065,
-          944.4228
+          -46.668048325,
+          -23.57362921,
+          931.7142605
         ]
       }
     },
@@ -12277,20 +12097,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 77234.0,
-        "start_simt": 77234.0,
-        "end_simt": 77286.0,
-        "duration_s": 53.0,
-        "id_a": "EC1.1_0058",
-        "id_b": "EC1.1_0081",
-        "dist_h_m": 1836.2911351686946,
-        "dist_v_m": 29.102050000000077,
-        "horizontal_ratio": 0.9915178915597703,
-        "vertical_ratio": 0.19095833333333384,
+        "simt": 77231.0,
+        "start_simt": 77203.0,
+        "end_simt": 77231.0,
+        "duration_s": 29.0,
+        "id_a": "EC1.1_0081",
+        "id_b": "HP100_0229",
+        "dist_h_m": 1840.5373848297756,
+        "dist_v_m": 73.78929300000004,
+        "horizontal_ratio": 0.9938106829534425,
+        "vertical_ratio": 0.48418171259842546,
         "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "eVTOL",
-        "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.19095833333333384,
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.48418171259842546,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12298,29 +12118,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.666113825,
-          -23.571772545,
-          897.5566249999999
+          -46.675112854999995,
+          -23.570909035,
+          968.9453535
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 77238.0,
+        "simt": 77240.0,
         "start_simt": 77219.0,
         "end_simt": 77266.0,
         "duration_s": 48.0,
         "id_a": "EC1.1_0054",
         "id_b": "EC1.1_0081",
-        "dist_h_m": 810.3790072559476,
-        "dist_v_m": 109.09045000000003,
-        "horizontal_ratio": 0.43756965834554407,
-        "vertical_ratio": 0.715816601049869,
+        "dist_h_m": 830.6184057168832,
+        "dist_v_m": 41.30224300000009,
+        "horizontal_ratio": 0.44849805924237757,
+        "vertical_ratio": 0.2710120931758536,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.43756965834554407,
+        "severity_ratio": 0.2710120931758536,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12328,9 +12148,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.671347575,
-          -23.573569495,
-          937.550825
+          -46.67141952,
+          -23.57309656,
+          975.2506085
         ]
       }
     },
@@ -12397,20 +12217,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 77247.0,
-        "start_simt": 77227.0,
-        "end_simt": 77273.0,
-        "duration_s": 47.0,
-        "id_a": "EC1.1_0081",
-        "id_b": "HP100_0231",
-        "dist_h_m": 547.2202484481737,
-        "dist_v_m": 112.29621700000007,
-        "horizontal_ratio": 0.29547529613832274,
-        "vertical_ratio": 0.7368518175853023,
+        "simt": 77251.0,
+        "start_simt": 77234.0,
+        "end_simt": 77286.0,
+        "duration_s": 53.0,
+        "id_a": "EC1.1_0058",
+        "id_b": "EC1.1_0081",
+        "dist_h_m": 629.8071606740484,
+        "dist_v_m": 0.43762100000003556,
+        "horizontal_ratio": 0.3400686612710845,
+        "vertical_ratio": 0.0028715288713913093,
         "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.29547529613832274,
+        "vehicle_type_b": "eVTOL",
+        "vehicle_pair": "eVTOL - eVTOL",
+        "severity_ratio": 0.0028715288713913093,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12418,9 +12238,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.66940737,
-          -23.57269067,
-          939.1537085
+          -46.666632129999996,
+          -23.571314,
+          955.0688395
         ]
       }
     },
@@ -12487,36 +12307,6 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 77258.0,
-        "start_simt": 77258.0,
-        "end_simt": 77294.0,
-        "duration_s": 37.0,
-        "id_a": "EC1.1_0081",
-        "id_b": "HP100_0233",
-        "dist_h_m": 1502.7022196399464,
-        "dist_v_m": 0.9144000000000005,
-        "horizontal_ratio": 0.8113942870626061,
-        "vertical_ratio": 0.006000000000000004,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.006000000000000004,
-        "is_nmac": false,
-        "is_mac": false,
-        "event_class": "lowc"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.662453735,
-          -23.56632631,
-          883.4628
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "simt": 77260.0,
         "start_simt": 77255.0,
         "end_simt": 77298.0,
@@ -12549,8 +12339,8 @@
       "properties": {
         "simt": 77276.0,
         "start_simt": 77217.0,
-        "end_simt": 77580.0,
-        "duration_s": 364.0,
+        "end_simt": 77579.0,
+        "duration_s": 363.0,
         "id_a": "EC1.1_0054",
         "id_b": "EC1.1_0058",
         "dist_h_m": 1330.4100580971085,
@@ -12601,6 +12391,36 @@
           -46.67654455500001,
           -23.564259274999998,
           1005.84
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 77278.0,
+        "start_simt": 77258.0,
+        "end_simt": 77293.0,
+        "duration_s": 36.0,
+        "id_a": "EC1.1_0081",
+        "id_b": "HP100_0233",
+        "dist_h_m": 1028.4280333531651,
+        "dist_v_m": 2.388795000000073,
+        "horizontal_ratio": 0.5553067134736313,
+        "vertical_ratio": 0.015674507874016225,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.015674507874016225,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.664163625,
+          -23.564243925,
+          925.1787825
         ]
       }
     },
@@ -12907,20 +12727,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 77591.0,
+        "simt": 77596.0,
         "start_simt": 77591.0,
-        "end_simt": 77632.0,
-        "duration_s": 42.0,
+        "end_simt": 77596.0,
+        "duration_s": 6.0,
         "id_a": "EC1.1_0058",
         "id_b": "HP100_0235",
-        "dist_h_m": 1842.1007855973269,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9946548518344097,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 1455.8908929016877,
+        "dist_v_m": 150.61889400000007,
+        "horizontal_ratio": 0.7861181927114944,
+        "vertical_ratio": 0.9883129527559059,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.7861181927114944,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -12928,9 +12748,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.742731375,
-          -23.538138905,
-          1005.84
+          -46.743446335,
+          -23.53801056,
+          930.530553
         ]
       }
     },
@@ -13477,20 +13297,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 78036.0,
+        "simt": 78054.0,
         "start_simt": 78036.0,
-        "end_simt": 78074.0,
-        "duration_s": 39.0,
+        "end_simt": 78073.0,
+        "duration_s": 38.0,
         "id_a": "EC1.1_0051",
         "id_b": "EC1.1_0082",
-        "dist_h_m": 1311.8730057320336,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.7083547547149209,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 161.26205075752569,
+        "dist_v_m": 0.11263499999995474,
+        "horizontal_ratio": 0.08707454144574821,
+        "vertical_ratio": 0.0007390748031493094,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.0007390748031493094,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -13498,9 +13318,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.659480105,
-          -23.566456975,
-          883.0056
+          -46.66001593,
+          -23.565953755,
+          914.7039675
         ]
       }
     },
@@ -13777,20 +13597,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 78227.0,
-        "start_simt": 78227.0,
-        "end_simt": 78278.0,
-        "duration_s": 52.0,
+        "simt": 78251.0,
+        "start_simt": 78228.0,
+        "end_simt": 78268.0,
+        "duration_s": 41.0,
         "id_a": "EC1.1_0023",
         "id_b": "EC1.1_0103",
-        "dist_h_m": 1850.282638863471,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9990726991703407,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 233.78824364573381,
+        "dist_v_m": 116.47898799999996,
+        "horizontal_ratio": 0.1262355527244783,
+        "vertical_ratio": 0.7642978215223094,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.1262355527244783,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -13798,9 +13618,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.757845450000005,
-          -23.52371244,
-          1036.32
+          -46.75644786,
+          -23.52513305,
+          978.080506
         ]
       }
     },
@@ -13959,8 +13779,8 @@
       "properties": {
         "simt": 78349.0,
         "start_simt": 78349.0,
-        "end_simt": 78451.0,
-        "duration_s": 103.0,
+        "end_simt": 78468.0,
+        "duration_s": 120.0,
         "id_a": "EC1.1_0051",
         "id_b": "HP100_0240",
         "dist_h_m": 1825.3151201039616,
@@ -14737,20 +14557,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 79053.0,
+        "simt": 79042.0,
         "start_simt": 79004.0,
         "end_simt": 79053.0,
         "duration_s": 50.0,
         "id_a": "EC1.1_0047",
         "id_b": "EC1.1_0105",
-        "dist_h_m": 1841.7531218665167,
-        "dist_v_m": 27.085700000000088,
-        "horizontal_ratio": 0.9944671284376441,
-        "vertical_ratio": 0.1777276902887145,
+        "dist_h_m": 1069.0725181185092,
+        "dist_v_m": 3.847894999999994,
+        "horizontal_ratio": 0.5772529795456313,
+        "vertical_ratio": 0.025248654855643003,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.1777276902887145,
+        "severity_ratio": 0.025248654855643003,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -14758,9 +14578,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.670194005,
-          -23.575037305000002,
-          896.54845
+          -46.670424435,
+          -23.57474079,
+          912.8567665
         ]
       }
     },
@@ -15667,50 +15487,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 80670.0,
+        "simt": 80675.0,
         "start_simt": 80649.0,
-        "end_simt": 80707.0,
-        "duration_s": 59.0,
+        "end_simt": 80701.0,
+        "duration_s": 53.0,
         "id_a": "EC1.1_0015",
         "id_b": "EC1.1_0112",
-        "dist_h_m": 301.14978917489503,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.16260787752424138,
-        "vertical_ratio": 0.0,
+        "dist_h_m": 8.223144485515975,
+        "dist_v_m": 90.25906800000007,
+        "horizontal_ratio": 0.004440142810753766,
+        "vertical_ratio": 0.5922511023622051,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.0,
-        "is_nmac": true,
-        "is_mac": false,
-        "event_class": "nmac"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -46.75183535,
-          -23.525860385,
-          1005.84
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "simt": 80685.0,
-        "start_simt": 80685.0,
-        "end_simt": 80728.0,
-        "duration_s": 44.0,
-        "id_a": "EC1.1_0112",
-        "id_b": "HP100_0256",
-        "dist_h_m": 1831.3959376078535,
-        "dist_v_m": 0.0,
-        "horizontal_ratio": 0.9888746963325343,
-        "vertical_ratio": 0.0,
-        "vehicle_type_a": "eVTOL",
-        "vehicle_type_b": "helicoptero",
-        "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.0,
+        "severity_ratio": 0.004440142810753766,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -15718,9 +15508,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.75240041,
-          -23.5374554,
-          1005.84
+          -46.751239565000006,
+          -23.526436375000003,
+          960.710466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "simt": 80701.0,
+        "start_simt": 80685.0,
+        "end_simt": 80701.0,
+        "duration_s": 17.0,
+        "id_a": "EC1.1_0112",
+        "id_b": "HP100_0256",
+        "dist_h_m": 608.9680997614149,
+        "dist_v_m": 150.71214200000009,
+        "horizontal_ratio": 0.32881646855367974,
+        "vertical_ratio": 0.9889248162729664,
+        "vehicle_type_a": "eVTOL",
+        "vehicle_type_b": "helicoptero",
+        "vehicle_pair": "eVTOL - helicoptero",
+        "severity_ratio": 0.32881646855367974,
+        "is_nmac": false,
+        "is_mac": false,
+        "event_class": "lowc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.750731875,
+          -23.536290705,
+          930.483929
         ]
       }
     },
@@ -15879,18 +15699,18 @@
       "properties": {
         "simt": 80993.0,
         "start_simt": 80966.0,
-        "end_simt": 81023.0,
-        "duration_s": 58.0,
+        "end_simt": 81022.0,
+        "duration_s": 57.0,
         "id_a": "EC1.1_0089",
         "id_b": "EC1.1_0127",
-        "dist_h_m": 423.5235628588744,
-        "dist_v_m": 0.7797580000000153,
-        "horizontal_ratio": 0.22868442918945703,
-        "vertical_ratio": 0.005116522309711386,
+        "dist_h_m": 423.6656422771153,
+        "dist_v_m": 1.6475060000000212,
+        "horizontal_ratio": 0.22876114593796723,
+        "vertical_ratio": 0.01081040682414712,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.005116522309711386,
+        "severity_ratio": 0.01081040682414712,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -15898,9 +15718,9 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.819255935,
-          -23.568302645000003,
-          888.113529
+          -46.819255185,
+          -23.568303495000002,
+          886.899897
         ]
       }
     },
@@ -16401,9 +16221,9 @@
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
         "severity_ratio": 0.0,
-        "is_nmac": true,
+        "is_nmac": false,
         "is_mac": false,
-        "event_class": "nmac"
+        "event_class": "lowc"
       },
       "geometry": {
         "type": "Point",
@@ -16507,20 +16327,20 @@
     {
       "type": "Feature",
       "properties": {
-        "simt": 82797.0,
+        "simt": 82772.0,
         "start_simt": 82771.0,
         "end_simt": 82832.0,
         "duration_s": 62.0,
         "id_a": "EC1.1_0048",
         "id_b": "EC1.1_0099",
-        "dist_h_m": 138.52990783916803,
-        "dist_v_m": 96.48599100000001,
-        "horizontal_ratio": 0.07480016621985315,
-        "vertical_ratio": 0.6331101771653543,
+        "dist_h_m": 1718.4736838260267,
+        "dist_v_m": 0.13510999999994056,
+        "horizontal_ratio": 0.927901557141483,
+        "vertical_ratio": 0.0008865485564300561,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "eVTOL",
         "vehicle_pair": "eVTOL - eVTOL",
-        "severity_ratio": 0.07480016621985315,
+        "severity_ratio": 0.0008865485564300561,
         "is_nmac": false,
         "is_mac": false,
         "event_class": "lowc"
@@ -16528,39 +16348,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.66842731,
-          -23.574247970000002,
-          931.2485955
+          -46.668570450000004,
+          -23.573584395,
+          923.452805
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "simt": 82827.0,
+        "simt": 82828.0,
         "start_simt": 82812.0,
         "end_simt": 82846.0,
         "duration_s": 35.0,
         "id_a": "EC1.1_0048",
         "id_b": "HP100_0271",
-        "dist_h_m": 415.2037295261984,
-        "dist_v_m": 0.32249400000000605,
-        "horizontal_ratio": 0.22419207857786091,
-        "vertical_ratio": 0.002116102362204764,
+        "dist_h_m": 493.7505948323859,
+        "dist_v_m": 2.591487000000029,
+        "horizontal_ratio": 0.2666039928900572,
+        "vertical_ratio": 0.017004507874015938,
         "vehicle_type_a": "eVTOL",
         "vehicle_type_b": "helicoptero",
         "vehicle_pair": "eVTOL - helicoptero",
-        "severity_ratio": 0.002116102362204764,
-        "is_nmac": true,
+        "severity_ratio": 0.017004507874015938,
+        "is_nmac": false,
         "is_mac": false,
-        "event_class": "nmac"
+        "event_class": "lowc"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -46.674730780000004,
-          -23.580787530000002,
-          882.844353
+          -46.674800545,
+          -23.580765695,
+          886.1289225
         ]
       }
     },
