@@ -14,6 +14,9 @@ corredores na REH compartilhada e o desconflito FCFS): 24 configurações (C1.x 
   na aba Capacidade e em `assets/data/critical_waypoints/`; versões dos assets no `index.html` dadas pelo hash do conteúdo.
 - Inclui a análise eVTOL × tráfego aeroportuário (FR24, dia de pico de SBSP, 01/12/2022) na aba Segurança
   e em `assets/data/airport_traffic/`, e a ocupação das quadrículas da CIRCEA.
+- As configurações sem desconflito de trajetórias (C1, C2, C5 e C9) também foram processadas com LoWC de 0,6 e 0,3 NM
+  (seletor “Critérios de separação”), com o mesmo `generate_dashboard.py` e somente `--lowc-horizontal-m` alterado; no
+  desconflito (C6 e C10), cada critério é uma simulação própria.
 - A condição nominal correspondente está em https://projetosigmasky.github.io/uam_metrics/.
 - Sem os arquivos de auditoria locais (`passage_events.jsonl`, `waypoints_by_replica.csv`,
   `assets/data/runs/`) e sem a calibração dos baselines, que pertence à condição nominal.
